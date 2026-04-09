@@ -1,0 +1,128 @@
+:root {
+  --bg: #ffffff;
+  --text: #111;
+  --primary: #007bff;
+}
+
+.dark {
+  --bg: #121212;
+  --text: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: #111;
+  color: white;
+}
+
+.navbar a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 20px;
+}
+
+.hero-text {
+  max-width: 400px;
+}
+
+.hero-image img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* Button */
+.cta {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: var(--primary);
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.cta:hover {
+  background: #0056b3;
+}
+
+/* Features */
+.features {
+  text-align: center;
+  padding: 50px;
+}
+
+.feature-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: #f1f1f1;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Pricing */
+.pricing {
+  text-align: center;
+  padding: 50px;
+}
+
+.price-card {
+  display: inline-block;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+/* Testimonials */
+.testimonials {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .feature-box {
+    flex-direction: column;
+    align-items: center;
+  }
+}
